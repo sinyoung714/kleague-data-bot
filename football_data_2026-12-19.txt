@@ -1,0 +1,20 @@
+=== FotMob Data ===
+<html lang="en" dir="ltr" data-color-scheme="light" style="view-transition-name: root;"><head><meta charset="utf-8" data-next-head=""><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" data-next-head=""><meta name="apple-itunes-app" content="app-id=488575683" data-next-head=""><link rel="alternate" href="android-app://com.mobilefootie.wc2010/http" data-next-head=""><link rel="apple-touch-icon" href="/img/android-icon-192x192.png" data-next-head=""><link rel="manifest" href="/manifest.json" data-next-head=""><link rel="icon" type="image/x-icon" href="/favicon.ico" data-next-head=""><link rel="icon" type="image/png" href="/favicon.png" data-next-head=""><link rel="icon" type="image/png" sizes="96x96" href="/img/favicon-96x96.png" data-next-head=""><link rel="icon" type="image/svg+xml" href="/favicon.svg" data-next-head=""><meta name="apple-mobile-web-app-title" content="FotMob" data-next-head=""><meta name="color-scheme" content="dark light" data-nex
+
+=== K-League Data ===
+<html lang="ko"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
+<title>서비스 일시 중단 안내 | 한국프로축구연맹</title>
+<style>
+:root{--navy:#112536;--paper:#f3f6f7;--white:#fff;--ink:#152d3b;--muted:#4e626b;--silver:#d5e0e1;--green:#136150;--soft:#e4f2ed;--frame:min(1248px,calc(100% - 96px));color-scheme:light}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.63 "Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid #a34814;outline-offset:5px}
+.frame{width:var(--frame);margin-inline:auto}
+.skip{position:absolute;top:10px;left:10px;z-index:10;padding:10px 17px;background:var(--white);transform:translateY(-150%)}
+.ski
